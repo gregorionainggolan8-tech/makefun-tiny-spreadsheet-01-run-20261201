@@ -1,4 +1,3 @@
-# makefun-tiny-spreadsheet-01-run-20261201
-Tiny spreadsheet evaluator (Node 22). Run `node main.ts`.
-[![bounty](https://img.shields.io/badge/live-blue)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201)
-[make.fun](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?ref=9v4j9w8w)
+[![make.fun · tiny-spreadsheet-01-run-20261201](https://make.fun/badge/tiny-spreadsheet-01-run-20261201.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/gregorionainggolan8-tech/makefun-tiny-spreadsheet-01-run-20261201/rank.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-spreadsheet-01-run-20261201/gregorionainggolan8-tech/makefun-tiny-spreadsheet-01-run-20261201/reward.svg)](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-spreadsheet-01-run-20261201)
